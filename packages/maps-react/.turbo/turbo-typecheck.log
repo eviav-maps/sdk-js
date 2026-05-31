@@ -1,0 +1,4 @@
+
+> @eviav/maps-react@0.1.0 typecheck /Users/gilsonquijije/Proyects/Eviav/packages/maps-react
+> tsc -p tsconfig.json --noEmit
+

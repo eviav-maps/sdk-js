@@ -1,0 +1,4 @@
+
+> @eviav/maps@0.1.0 build /Users/gilsonquijije/Proyects/Eviav/packages/maps
+> tsc -p tsconfig.json
+

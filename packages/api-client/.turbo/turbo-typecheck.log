@@ -1,0 +1,4 @@
+
+> @eviav/api-client@0.1.0 typecheck /Users/gilsonquijije/Proyects/Eviav/packages/api-client
+> tsc -p tsconfig.json --noEmit
+

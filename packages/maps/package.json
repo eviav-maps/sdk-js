@@ -1,0 +1,38 @@
+{
+  "name": "@eviav/maps",
+  "version": "0.2.1",
+  "description": "Cliente JavaScript oficial de Eviav Maps — wrapper sobre MapLibre GL JS con autenticación, helpers y branding Eviav. Reemplaza npm install maplibre-gl en proyectos que usen tiles, geocoding o routing de Eviav.",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/eviav-maps/sdk-js.git", "directory": "packages/maps" },
+  "homepage": "https://eviav.com/docs#impl-browser",
+  "bugs": { "url": "mailto:support@eviav.com" },
+  "author": "Eviav <support@eviav.com>",
+  "keywords": ["eviav", "maps", "maplibre", "geocoding", "tiles", "routing", "geospatial", "latam"],
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "eslint ."
+  },
+  "peerDependencies": {
+    "maplibre-gl": ">=4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.1",
+    "maplibre-gl": "^5.1.0",
+    "typescript": "^5.7.3"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

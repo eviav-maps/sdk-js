@@ -1,0 +1,4 @@
+
+> @eviav/api-client@0.0.0 build /Users/gilsonquijije/Proyects/Eviav/packages/api-client
+> tsc -p tsconfig.json
+

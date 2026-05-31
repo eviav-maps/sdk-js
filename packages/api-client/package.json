@@ -1,0 +1,29 @@
+{
+  "name": "@eviav/api-client",
+  "version": "0.1.0",
+  "description": "Cliente HTTP oficial de Eviav — TypeScript tipado para los 18 servicios: geocoding, ruteo, mapas, tiles, IA. Funciona en Node 20+, Bun, Deno y browser moderno.",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/eviav-maps/sdk-js.git", "directory": "packages/api-client" },
+  "homepage": "https://eviav.com/docs",
+  "bugs": { "url": "mailto:support@eviav.com" },
+  "author": "Eviav <support@eviav.com>",
+  "keywords": ["eviav", "api", "geocoding", "routing", "tiles", "maps", "isochrone", "fleet", "vroom", "latam"],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "lint": "eslint .",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
